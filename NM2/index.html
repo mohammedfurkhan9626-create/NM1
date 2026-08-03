@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+</head>
+<body>
+
+    <!-- Event Title and Description -->
+    <header>
+        <h1>Front-End Development Workshop 2026</h1>
+        <p>
+            This workshop helps students learn the basics of HTML, CSS, and JavaScript
+            by building real-world projects.
+        </p>
+    </header>
+
+    <hr>
+
+    <!-- Event Information Section -->
+    <section>
+        <h2>Event Information</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Event Date</th>
+                <td>10 April 2026</td>
+            </tr>
+            <tr>
+                <th>Time</th>
+                <td>10:00 AM - 4:00 PM</td>
+            </tr>
+            <tr>
+                <th>Venue</th>
+                <td>College Auditorium</td>
+            </tr>
+            <tr>
+                <th>Organizer</th>
+                <td>Department of Computer Science</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <section>
+        <h2>Event Registration Form</h2>
+
+        <form>
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label>Name:</label><br>
+                <input type="text" name="name"><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" name="email"><br><br>
+
+                <label>Phone Number:</label><br>
+                <input type="tel" name="phone"><br><br>
+
+                <label>Date of Birth:</label><br>
+                <input type="date" name="dob"><br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Other
+            </fieldset>
+
+            <br>
+
+            <!-- Event Details -->
+            <fieldset>
+                <legend>Event Selection</legend>
+
+                <label>Select Event:</label><br>
+                <select>
+                    <option>Web Development</option>
+                    <option>UI/UX Design</option>
+                    <option>JavaScript Basics</option>
+                </select><br><br>
+
+                <label>Mode of Participation:</label><br>
+                <input type="radio" name="mode"> Online
+                <input type="radio" name="mode"> Offline
+            </fieldset>
+
+            <br>
+
+            <!-- Additional Details -->
+            <fieldset>
+                <legend>Additional Details</legend>
+
+                <label>College / Company Name:</label><br>
+                <input type="text"><br><br>
+
+                <label>Upload ID Proof:</label><br>
+                <input type="file"><br><br>
+
+                <label>Comments / Expectations:</label><br>
+                <textarea rows="4" cols="40"></textarea>
+            </fieldset>
+
+            <br>
+
+            <!-- Declaration -->
+            <input type="checkbox"> I confirm that the above details are correct.
+
+            <br><br>
+
+            <!-- Buttons -->
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Registered Participants (Static Table) -->
+    <section>
+        <h2>Registered Participants</h2>
+
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Event</th>
+                <th>Mode</th>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>john@example.com</td>
+                <td>9876543210</td>
+                <td>Web Development</td>
+                <td>Online</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact: support@event.com</p>
+        <p>Help Desk: +91 98765 43210</p>
+        <p>&copy; 2026 Event Registration System</p>
+    </footer>
+
+</body>
+</html>

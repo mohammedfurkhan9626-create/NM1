@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Activity Tracker</title>
+  <link rel="stylesheet" href="styli.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Student Activity Tracker</h1>
+      <p id="welcome-message">Welcome, Student!</p>
+    </header>
+
+    <main>
+      <section id="home-section">
+        <button id="view-activities-btn">Go to Activity List</button>
+      </section>
+
+      <section id="activity-section" class="hidden">
+        <h2>Activity List</h2>
+        <div id="activity-list"></div>
+        <p id="progress-summary"></p>
+        <button id="back-home-btn">Back to Home</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
